@@ -1,4 +1,4 @@
-# Dhaba Billing System in C
+# Hotel Billing Menu System in C
 
 ## Overview
 
